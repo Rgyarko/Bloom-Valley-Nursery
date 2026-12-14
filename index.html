@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <header>
+      <div id="header-upper">
+        <a href="index.html">
+          <img src="image/logo.png" height="" alt="" width="" id="logo" />
+        </a>
+        <h1 id="client-name">Bloom Valley Nursery</h1>
+      </div>
+
+      <nav>
+        <ul class="navbar-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">gallery</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="community.html">community </a></li>
+        </ul>
+
+        <button class="navbar">
+          <b class="fa-solid fa-bars"></b>
+          <ul class="navbar-list-mobile">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">gallery</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="community.html">community </a></li>
+          </ul>
+        </button>
+      </nav>
+    </header>
+
+    <!--Main content-->
+    <main>
+      <section class="About Us">
+        <div>
+          <h2 id="business-hours">
+            <p>Hours Of Operation</p>
+            <li>Monday - Friday : 9.a.m to 6.p.m</li>
+            <li>Saturday - Sunday : 10.a.m to 5.p.m</li>
+
+            <p>
+              We are a small business dedicated to providing quality product.
+            </p>
+          </h2>
+
+          <!--Product categories and  Services--->
+          <h3 id="Product-cate">
+            <p>Featured Categories</p>
+            <ul>
+              <li>Indoor Plant</li>
+              <li>Outdoor Plants</li>
+              <li>Flower</li>
+              <li>Potting soil</li>
+            </ul>
+          </h3>
+
+          <h4 id="Services">
+            <p>Our Services</p>
+            <ul>
+              <li>Plant Care Advice</li>
+              <li>Landscaping</li>
+              <li>Plant Delivery</li>
+            </ul>
+          </h4>
+        </div>
+      </section>
+
+      <section class="Gallery">
+        <div class="product">
+          <img src="image/AppleTree.png" alt="AppleTree" width="" />
+          <p>Apple Tree - $54.99</p>
+          <button
+            type="button"
+            class="add-to-cart-button"
+            data-item="Apple Tree -$54.99"
+          >
+            Add To Cart
+          </button>
+        </div>
+
+        <div class="product">
+          <img src="image/AloePlant.png" alt="" width="" />
+          <p>Aloe Plant - $21.99</p>
+          <button
+            type="button"
+            class="add-to-cart-button"
+            data-item="Aloe Plant -$21.99"
+          >
+            Add To Cart
+          </button>
+        </div>
+
+        <div class="product">
+          <img src="image/PottingSoil.png" alt="" width="" />
+          <p>Potting Soil - $7.99</p>
+          <button
+            type="button"
+            class="add-to-cart-button"
+            data-item="Potting Soil -$7.99"
+          >
+            Add To Cart
+          </button>
+        </div>
+
+        <div class="product">
+          <img src="image/BirdHouse.png" alt="" width="" />
+          <p>Bird House- $9.99</p>
+          <button
+            type="button"
+            class="add-to-cart-button"
+            data-item="Bird House -$9.99"
+          >
+            Add To Cart
+          </button>
+        </div>
+
+        <div class="product">
+          <img src="image/BirchTree.png" alt="" width="" />
+          <p>Birch Tree -$50.00</p>
+          <button
+            type="button"
+            class="add-to-cart-button"
+            data-item="Birch Tree -$50.00"
+          >
+            Add To Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="image/MapleTree.png" alt="" width="" />
+          <p>Maple Tree -$10.99</p>
+          <button
+            type="button"
+            class="add-to-cart-button"
+            data-item="Mapple Tree -$10.99"
+          >
+            Add To Cart
+          </button>
+        </div>
+
+        <div class="product">
+          <img src="image/WateringCan.png" alt="" width="" />
+          <p>Watering Can $25.00</p>
+          <button
+            type="button"
+            class="add-to-cart-button"
+            data-item="Watering Can -$25.00"
+          >
+            Add To Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="image/SpiderPlant.png" alt="" width="" />
+          <p>Spider Plant $15.00</p>
+          <button
+            type="button"
+            class="add-to-cart-button"
+            data-item="Spider Plant -$15.00"
+          >
+            Add To Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="image/StringofPearls.png" alt="" width="" />
+          <p>String of Pearls $24.99</p>
+          <button
+            type="button"
+            class="add-to-cart-button"
+            data-item="String of Pearls -$24.99"
+          >
+            Add To Cart
+          </button>
+        </div>
+
+        <button type="button" class="view-cart-button">View Cart</button>
+
+        <div id="cart-modal" class="modal">
+          <div class="modal-content">
+            <span class="close" id="close-cart-modal">x</span>
+            <p>Your Cart</p>
+            <ul id="cart-items"></ul>
+            <br />
+            <button
+              type="clear-cart-button"
+              id="clear-cart-button"
+              class="cart-button"
+            >
+              Clear Cart
+            </button>
+
+            <button type="button" id="process-order-button" class="cart-button">
+              Process Order
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="Community-inv">
+        <div>
+          <h5>Community Involment</h5>
+          <p>We support local businesses and charities.</p>
+          <p>
+            Bloom Garden highlights local Agriculture events,community stories,
+            and upcoming educational opportunities in our NEWSLETTER.
+          </p>
+          <p>We support local food banks.</p>
+        </div>
+
+        <div id="Events">
+          <p>Events & Collaborations</p>
+          <p>Join our upcoming sales event and brand collaboration.</p>
+          <p>
+            We provide education seminars such as culinary mushroom,edibles
+            perennials and seed starting.
+          </p>
+        </div>
+
+        <div id="Offers">
+          <p>Exclusive Offers</p>
+          <p>Get plant care tips & exclusive offers</p>
+        </div>
+
+        <div id="Reviews">
+          <h6>Customer Testimonial</h6>
+          <p>"Customer Quote" - *****</p>
+
+          <p>"Amazing Service!"</p>
+
+          <p>"I love these product!"</p>
+
+          <p>
+            "if you have a problems,take pictures.they can help you fix them!.
+            The team is so helpful and patient,focusing on my long-term success
+            rather than just making a quick sale."
+          </p>
+
+          <p>"I love this place! The variety here is outstanding."</p>
+        </div>
+
+        <!--Customer feedback and Survey-->
+
+        <div id="Feedback">
+          <p>Feedback / Customer Survey</p>
+          <p>Share your opinion</p>
+          <p>How would you rate your experience with us?</p>
+          <p>* * * * *</p>
+
+          <form>
+            <label for="fname">First name:</label><br />
+            <input type="text" id="fname" name="fname" required /><br />
+            <label for="lname">Last name:</label><br />
+            <input type="text" id="lname" name="lname" required /><br />
+            <label for="Phone">Phone:</label><br />
+            <input type="text" id="Phone" required /><br />
+            <label for="email">Email:</label><br />
+            <input type="email" id="email" name="email" required /><br />
+            <input type="submit" value="Submit" />
+          </form>
+        </div>
+
+        <!--Social media pages to look up Bloom Garden--->
+
+        <div id="Social-Icon">
+          <p>Follow Us</p>
+          <a href="#">
+            <img src="image/facebook.png" alt="Facebook" width="" />
+          </a>
+          <a href="#">
+            <img src="image/tiktok.png" alt="Tiktok" width="" />
+          </a>
+        </div>
+      </section>
+    </main>
+    <!--Footer-->
+    <footer>
+      <p>&copy;2026 Bloom Valley Nursery. All right Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
